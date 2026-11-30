@@ -50,6 +50,8 @@ A estrutura será ampliada conforme os primeiros materiais forem revisados. Nenh
 
 O [primeiro kit gratuito](docs/kit-inicial.md) já reúne um checklist de sessão, um modelo de revisão espaçada, um registro de dúvidas e um acompanhamento semanal. Os arquivos podem ser usados como texto, impressos ou adaptados para uma planilha.
 
+A [Trilha zero: organizar o próprio estudo](materiais/trilha-zero-organizacao.md) apresenta um caminho inicial em cinco sessões flexíveis. O projeto também documenta [como testar os materiais](docs/como-testar.md) e mantém uma [política de privacidade](docs/privacidade.md) para orientar exemplos, feedback e contribuições.
+
 ## Status
 
 Projeto inicial em planejamento e organização. Ainda não representa uma plataforma educacional completa nem contém métricas consolidadas de usuários, downloads ou colaboradores externos.
