@@ -21,6 +21,12 @@ Fontes oficiais: [página do programa](https://claude.com/contact-sales/claude-f
 
 Portanto, este repositório pode ser apresentado como um projeto aberto em construção e, se apropriado, pela faixa discricionária de impacto no ecossistema. Não deve ser apresentado como se já atingisse os limites quantitativos das outras faixas.
 
+## Verificação realizada em 30 de novembro de 2026
+
+A API pública do GitHub informa que a conta `agendaelicsa-jpg` foi criada em `2026-07-29`. Como os termos atuais exigem uma conta GitHub com pelo menos dois anos, o requisito de idade da conta ainda não está atendido. A conta também não deve ser apresentada como elegível antes dessa data, salvo se a Anthropic alterar os termos ou confirmar uma exceção diretamente.
+
+O bloqueio observado no formulário é compatível com essa pré-condição, e não indica problema no texto enviado. A candidatura deve ser reconsiderada somente quando todos os requisitos gerais estiverem atendidos e os termos vigentes forem conferidos novamente.
+
 ## Checklist antes do envio
 
 - [ ] Confirmar que a conta GitHub do candidato tem pelo menos dois anos.
