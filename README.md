@@ -1,0 +1,59 @@
+# Eli Mastery Open Education
+
+Iniciativa aberta da Eli Mastery Academy para ampliar o acesso a recursos de estudo, organização da aprendizagem e preparação para exames.
+
+## Sobre o projeto
+
+Este repositório reúne materiais, modelos e ideias educacionais que podem ser utilizados, adaptados e aprimorados pela comunidade. O projeto está em fase inicial e será construído gradualmente, com atenção à clareza, à responsabilidade e à acessibilidade.
+
+A proposta é desenvolver uma base gratuita que ajude estudantes a:
+
+- organizar uma rotina de estudos possível de manter;
+- dividir conteúdos complexos em etapas menores;
+- acompanhar revisão, prática e progresso;
+- utilizar diferentes formas de explicação e exercício;
+- preparar-se para exames com mais autonomia.
+
+## Acessibilidade educacional
+
+Uma frente importante do projeto é pesquisar e desenvolver estratégias de estudo mais acessíveis para pessoas autistas e para estudantes com TDAH/TDA. Isso inclui, entre outras possibilidades:
+
+- instruções claras e previsíveis;
+- tarefas divididas em passos menores;
+- redução de sobrecarga cognitiva;
+- rotinas flexíveis e adaptáveis;
+- materiais com diferentes formas de apresentação;
+- pausas, revisão espaçada e acompanhamento visual;
+- alternativas para demonstrar compreensão.
+
+Essas práticas não substituem avaliação ou acompanhamento profissional. O projeto busca oferecer recursos educacionais e não fazer diagnóstico ou tratamento.
+
+## Princípios
+
+1. **Acesso gradual:** começar com recursos simples, gratuitos e reutilizáveis.
+2. **Privacidade:** não publicar dados de alunos, clientes, credenciais, tokens ou documentos confidenciais.
+3. **Transparência:** indicar o que é material autoral, referência externa ou conteúdo ainda em revisão.
+4. **Revisão humana:** ferramentas de inteligência artificial podem auxiliar a produção, mas todo material deve ser revisado antes da publicação.
+5. **Respeito às diferenças:** acessibilidade deve ampliar escolhas, não impor um único modo de aprender.
+
+## Estrutura planejada
+
+- `docs/` — documentação pedagógica e decisões do projeto;
+- `materiais/` — materiais educacionais gratuitos, quando publicados;
+- `modelos/` — modelos de planejamento, revisão e acompanhamento;
+- `acessibilidade/` — orientações e experiências sobre acessibilidade educacional;
+- `CONTRIBUTING.md` — orientações para contribuições futuras.
+
+A estrutura será ampliada conforme os primeiros materiais forem revisados. Nenhum arquivo da plataforma privada Eli Mastery Academy faz parte deste repositório.
+
+## Status
+
+Projeto inicial em planejamento e organização. Ainda não representa uma plataforma educacional completa nem contém métricas consolidadas de usuários, downloads ou colaboradores externos.
+
+## Como contribuir
+
+Sugestões podem ser enviadas por issues com linguagem respeitosa e informações suficientes para reprodução ou análise. Antes de enviar uma contribuição, não inclua dados pessoais, credenciais, chaves de API, informações de alunos ou conteúdo protegido de terceiros.
+
+## Licença
+
+O conteúdo deste repositório é disponibilizado sob a licença MIT, salvo indicação diferente em um arquivo ou pasta específica.
