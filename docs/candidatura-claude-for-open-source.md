@@ -44,3 +44,13 @@ Portanto, este repositório pode ser apresentado como um projeto aberto em const
 > The goal is to make high-quality study organization and accessible learning resources easier to reuse, especially for people who are underserved by rigid study formats. All published work will remain open source, and project growth will be measured through verifiable public contributions and responsible feedback rather than inflated activity.
 
 Este texto deve ser adaptado apenas com fatos que possam ser comprovados no momento da candidatura.
+
+## Texto separado para os campos do formulário
+
+### Reach and impact
+
+> Eli Mastery Open Education is an early-stage public MIT-licensed project, so I will not claim downloads, users, dependents, or external contributors that do not yet exist. Its purpose is to address a gap in accessible study resources: reusable, structured materials for study organization and exam preparation, with progressive levels and practical adaptations for autistic learners and learners with ADHD/ADD. The repository already contains free study kits, structured JSON materials, a validation pipeline, automated tests, GitHub Actions, accessibility and privacy documentation, and a local static study interface that works without accounts or data collection. The project is intentionally separate from the private Eli Mastery Academy platform and contains no student records, credentials, private integrations, or proprietary application code. I am applying under the program's discretionary ecosystem-impact path and will measure growth through verifiable public contributions, responsible feedback, and reuse rather than inflated activity.
+
+### How I will use the subscription
+
+> I will use Claude to improve the quality of the open educational project while keeping human review as a requirement. The main uses will be drafting and reviewing structured educational materials, checking clarity and accessibility, developing and testing the static study interface, improving documentation, analyzing contributor feedback, and maintaining reproducible validation workflows. I will use the subscription to make the project more useful to students and future contributors, not to process student data or private institutional information. All published improvements will remain in the public repository under its open-source license. Legal and factual checks, source verification, accessibility decisions, privacy review, and final publication decisions will remain under human responsibility.
