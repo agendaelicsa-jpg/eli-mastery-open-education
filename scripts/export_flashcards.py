@@ -26,7 +26,11 @@ def main() -> int:
             })
 
     with output.open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=["id", "material", "level", "front", "back", "source_file"])
+        writer = csv.DictWriter(
+            handle,
+            fieldnames=["id", "material", "level", "front", "back", "source_file"],
+            lineterminator="\n",
+        )
         writer.writeheader()
         writer.writerows(rows)
     print(f"Cartões exportados: {output} ({len(rows)} cartão(ões))")

@@ -1,0 +1,54 @@
+{
+  "id": "classificar-informacao-intermediario",
+  "title": "Comparar informações e decidir o que revisar primeiro",
+  "area": "organização dos estudos",
+  "subject": "análise e revisão",
+  "topic": "comparação de definição, exemplo e dúvida",
+  "level": "intermediario",
+  "objective": "Comparar uma definição, um exemplo e uma dúvida, organizar uma ordem de revisão e justificar por que ela evita uma conclusão precipitada.",
+  "support": [
+    "quadro para separar definição, exemplo e dúvida",
+    "lista de verificação de linguagem e evidência",
+    "registro de informação ainda não conferida",
+    "possibilidade de dividir a atividade em duas sessões"
+  ],
+  "activity": [
+    "Leia uma definição fictícia e um exemplo que parece contrariá-la.",
+    "Registre a palavra ou informação que pode explicar a aparente contradição.",
+    "Organize uma ordem de revisão começando pela dúvida mais capaz de alterar a análise.",
+    "Compare o exemplo com cada parte da definição.",
+    "Escreva uma conclusão provisória e indique o que ainda precisa ser conferido."
+  ],
+  "verification": [
+    "A resposta distingue contradição real de possível diferença de linguagem ou contexto.",
+    "A ordem de revisão é explicada com base no impacto de cada informação.",
+    "A conclusão provisória reconhece limites e indica um próximo passo verificável."
+  ],
+  "flashcards": [
+    {
+      "front": "O que fazer antes de concluir que um exemplo contradiz uma definição?",
+      "back": "Esclarecer os termos usados, comparar o exemplo com cada parte da definição e verificar se há uma informação de contexto que altera a leitura."
+    },
+    {
+      "front": "Como escolher o que revisar primeiro?",
+      "back": "Comece pela dúvida cuja resposta pode mudar a interpretação ou a decisão sobre o restante do material."
+    }
+  ],
+  "accessibility": {
+    "clear_instructions": true,
+    "small_steps": true,
+    "adaptation": "Fornecer um quadro com uma linha por informação, ler o caso em partes e aceitar uma resposta oral, escrita ou visual.",
+    "privacy_checked": true
+  },
+  "sources": [
+    {
+      "title": "Material autoral demonstrativo",
+      "url_or_note": "Exemplo fictício criado para demonstrar o nível intermediário."
+    }
+  ],
+  "review": {
+    "status": "published",
+    "last_reviewed": "2026-11-30",
+    "reviewer_note": "Exemplo revisado quanto à ordem de raciocínio, reconhecimento de incerteza e adaptação de carga cognitiva."
+  }
+}

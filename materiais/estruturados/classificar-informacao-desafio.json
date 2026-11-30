@@ -1,0 +1,56 @@
+{
+  "id": "classificar-informacao-desafio",
+  "title": "Criar um guia de classificação para um tema inédito",
+  "area": "organização dos estudos",
+  "subject": "transferência e comunicação",
+  "topic": "criação de guia reutilizável",
+  "level": "desafio",
+  "objective": "Transferir o método de classificação para um tema inédito e criar um guia compreensível, verificável e adaptável a diferentes formas de estudo.",
+  "support": [
+    "rubrica de progressão",
+    "modelo de registro de incertezas",
+    "exemplos fictícios de definição, exemplo e dúvida",
+    "opção de produzir uma versão curta antes da versão detalhada"
+  ],
+  "activity": [
+    "Escolha um tema fictício que não tenha sido usado nos materiais anteriores.",
+    "Defina as categorias que outra pessoa deverá reconhecer.",
+    "Crie um exemplo e um contraexemplo para cada categoria.",
+    "Descreva um procedimento de decisão e uma forma de registrar incertezas.",
+    "Produza uma versão curta e uma versão detalhada do guia.",
+    "Defina um critério simples para verificar se outra pessoa conseguiu usar o guia."
+  ],
+  "verification": [
+    "O guia separa regra, exemplo, contraexemplo e incerteza sem misturar suas funções.",
+    "Outra pessoa consegue aplicar o procedimento a uma situação nova.",
+    "A versão curta preserva as decisões essenciais sem apagar limites ou exceções.",
+    "O critério de verificação observa o uso do guia, e não características pessoais do estudante."
+  ],
+  "flashcards": [
+    {
+      "front": "O que um guia transferível precisa preservar ao mudar de tema?",
+      "back": "As funções das categorias, a ordem de decisão, o registro de incertezas e um modo de verificar se o guia funcionou."
+    },
+    {
+      "front": "Por que criar uma versão curta e uma detalhada?",
+      "back": "Para oferecer diferentes portas de entrada sem retirar da versão detalhada os limites, exemplos e condições importantes."
+    }
+  ],
+  "accessibility": {
+    "clear_instructions": true,
+    "small_steps": true,
+    "adaptation": "Permitir escolher o tema, usar um mapa visual ou gravação de áudio e dividir a produção do guia em sessões independentes.",
+    "privacy_checked": true
+  },
+  "sources": [
+    {
+      "title": "Material autoral demonstrativo",
+      "url_or_note": "Exemplo fictício criado para demonstrar desafio e transferência."
+    }
+  ],
+  "review": {
+    "status": "published",
+    "last_reviewed": "2026-11-30",
+    "reviewer_note": "Exemplo revisado quanto à transferência, comunicação em formatos alternativos, critérios observáveis e privacidade."
+  }
+}

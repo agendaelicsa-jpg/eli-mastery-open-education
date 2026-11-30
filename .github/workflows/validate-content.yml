@@ -5,7 +5,9 @@ on:
     paths:
       - 'materiais/estruturados/**'
       - 'scripts/validate_materials.py'
+      - 'scripts/build_catalog.py'
       - 'scripts/build_app_data.py'
+      - 'scripts/export_flashcards.py'
       - 'app/**'
       - 'especificacao/material.schema.json'
       - '.github/workflows/validate-content.yml'
@@ -13,7 +15,9 @@ on:
     paths:
       - 'materiais/estruturados/**'
       - 'scripts/validate_materials.py'
+      - 'scripts/build_catalog.py'
       - 'scripts/build_app_data.py'
+      - 'scripts/export_flashcards.py'
       - 'app/**'
       - 'especificacao/material.schema.json'
       - '.github/workflows/validate-content.yml'
@@ -33,7 +37,13 @@ jobs:
           python-version: '3.x'
       - name: Validar materiais
         run: python scripts/validate_materials.py
+      - name: Gerar catálogo
+        run: python scripts/build_catalog.py materiais/estruturados CATALOG.md
       - name: Gerar índice da interface
-        run: python scripts/build_app_data.py
+        run: python scripts/build_app_data.py materiais/estruturados app/materials.json
+      - name: Gerar cartões
+        run: python scripts/export_flashcards.py materiais/estruturados flashcards.csv
       - name: Executar testes
         run: python -m unittest discover -s tests -p 'test_*.py'
+      - name: Verificar arquivos derivados
+        run: git diff --exit-code -- CATALOG.md app/materials.json flashcards.csv

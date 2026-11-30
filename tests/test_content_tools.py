@@ -66,10 +66,16 @@ class ContentToolsTests(unittest.TestCase):
             )
             self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
             materials = json.loads(output.read_text(encoding="utf-8"))
-            self.assertEqual(len(materials), 2)
+            self.assertEqual(len(materials), 5)
             self.assertEqual(
                 {material["id"] for material in materials},
-                {"classificar-informacao-inicial", "construir-procedimento-decisao-avancado"},
+                {
+                    "classificar-informacao-inicial",
+                    "classificar-informacao-basico",
+                    "classificar-informacao-intermediario",
+                    "construir-procedimento-decisao-avancado",
+                    "classificar-informacao-desafio",
+                },
             )
 
 

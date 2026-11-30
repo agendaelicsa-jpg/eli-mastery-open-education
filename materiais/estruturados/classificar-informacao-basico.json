@@ -1,0 +1,53 @@
+{
+  "id": "classificar-informacao-basico",
+  "title": "Classificar três informações e justificar uma escolha",
+  "area": "organização dos estudos",
+  "subject": "compreensão e revisão",
+  "topic": "classificação e justificativa",
+  "level": "basico",
+  "objective": "Classificar frases como definição, exemplo ou dúvida e justificar a classificação com base na função da frase.",
+  "support": [
+    "definição explica o significado de algo",
+    "exemplo mostra uma situação concreta",
+    "dúvida indica o que ainda precisa ser esclarecido",
+    "modelo de justificativa em uma frase"
+  ],
+  "activity": [
+    "Leia três frases fictícias sobre um conceito de estudo.",
+    "Classifique cada frase como definição, exemplo ou dúvida.",
+    "Escolha uma classificação e justifique a escolha explicando a função da frase.",
+    "Marque uma palavra ou trecho que ainda exigiria conferência."
+  ],
+  "verification": [
+    "A pessoa classifica corretamente as três frases.",
+    "A justificativa explica a função da frase sem apenas repetir o rótulo.",
+    "A pessoa distingue uma informação compreendida de uma dúvida ainda aberta."
+  ],
+  "flashcards": [
+    {
+      "front": "Como diferenciar um exemplo de uma definição?",
+      "back": "A definição explica o significado ou a regra geral; o exemplo mostra uma situação concreta em que a ideia aparece."
+    },
+    {
+      "front": "O que uma boa justificativa deve explicar?",
+      "back": "Deve relacionar a classificação à função que a frase cumpre, em vez de apenas repetir o nome da categoria."
+    }
+  ],
+  "accessibility": {
+    "clear_instructions": true,
+    "small_steps": true,
+    "adaptation": "Permitir classificar com cores, símbolos, fala ou escrita e oferecer uma frase-modelo para iniciar a justificativa.",
+    "privacy_checked": true
+  },
+  "sources": [
+    {
+      "title": "Material autoral demonstrativo",
+      "url_or_note": "Exemplo fictício criado para demonstrar o nível básico."
+    }
+  ],
+  "review": {
+    "status": "published",
+    "last_reviewed": "2026-11-30",
+    "reviewer_note": "Exemplo revisado quanto à clareza, progressão, acessibilidade e ausência de dados reais."
+  }
+}
