@@ -52,6 +52,8 @@ O [primeiro kit gratuito](docs/kit-inicial.md) já reúne um checklist de sessã
 
 A [Trilha zero: organizar o próprio estudo](materiais/trilha-zero-organizacao.md) apresenta um caminho inicial em cinco sessões flexíveis. O projeto também documenta [como testar os materiais](docs/como-testar.md) e mantém uma [política de privacidade](docs/privacidade.md) para orientar exemplos, feedback e contribuições.
 
+O [exemplo preenchido](materiais/exemplo-preenchido.md) mostra uma situação fictícia do começo ao acompanhamento semanal. Os [critérios de qualidade](docs/criterios-de-qualidade.md) orientam a revisão de novos materiais antes da publicação.
+
 ## Status
 
 Projeto inicial em planejamento e organização. Ainda não representa uma plataforma educacional completa nem contém métricas consolidadas de usuários, downloads ou colaboradores externos.
