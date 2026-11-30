@@ -29,3 +29,5 @@ jobs:
           python-version: '3.x'
       - name: Validar materiais
         run: python scripts/validate_materials.py
+      - name: Executar testes
+        run: python -m unittest discover -s tests -p 'test_*.py'

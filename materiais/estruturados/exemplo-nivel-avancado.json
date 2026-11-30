@@ -1,0 +1,54 @@
+{
+  "id": "construir-procedimento-decisao-avancado",
+  "title": "Construir um procedimento de decisão em situação nova",
+  "area": "organização dos estudos",
+  "subject": "análise e transferência",
+  "topic": "decisão fundamentada com informação incompleta",
+  "level": "avancado",
+  "objective": "Construir um procedimento justificável para analisar uma situação nova, separar fatos relevantes e registrar o que ainda precisa ser conferido.",
+  "support": [
+    "lista de fatos disponíveis",
+    "modelo de registro de incertezas",
+    "possibilidade de consultar fontes",
+    "rubrica de progressão"
+  ],
+  "activity": [
+    "Separe os fatos comuns dos fatos novos em uma situação fictícia.",
+    "Indique qual informação pode alterar a decisão.",
+    "Descreva a ordem das verificações necessárias.",
+    "Escreva uma conclusão provisória e seu limite.",
+    "Registre a fonte ou a pergunta que ainda precisa ser investigada."
+  ],
+  "verification": [
+    "O procedimento apresenta etapas em ordem compreensível.",
+    "A resposta distingue fato, hipótese e informação ainda não conferida.",
+    "A conclusão explica quais elementos foram considerados e reconhece limites."
+  ],
+  "flashcards": [
+    {
+      "front": "O que deve ser separado antes de analisar uma situação nova?",
+      "back": "Os fatos comuns, os fatos novos, as hipóteses e as informações ainda não conferidas."
+    },
+    {
+      "front": "O que torna uma conclusão provisória mais confiável?",
+      "back": "Explicar quais fatos foram considerados, indicar a justificativa e registrar o que ainda precisa ser conferido."
+    }
+  ],
+  "accessibility": {
+    "clear_instructions": true,
+    "small_steps": true,
+    "adaptation": "Oferecer um quadro com uma linha por fato, permitir consulta às fontes e dividir a análise em duas sessões.",
+    "privacy_checked": true
+  },
+  "sources": [
+    {
+      "title": "Material autoral demonstrativo",
+      "url_or_note": "Exemplo fictício criado para demonstrar o nível avançado."
+    }
+  ],
+  "review": {
+    "status": "published",
+    "last_reviewed": "2026-11-30",
+    "reviewer_note": "Exemplo revisado para verificar progressão, clareza das etapas, adaptação e ausência de dados reais."
+  }
+}

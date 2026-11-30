@@ -64,6 +64,8 @@ A [demonstração dos cinco níveis](materiais/demonstracao-cinco-niveis.md) apl
 
 Para permitir expansão futura, o projeto também possui um [formato JSON](especificacao/material.schema.json), um [validador sem dependências externas](scripts/validate_materials.py) e um [pipeline de conteúdo](docs/pipeline-de-conteudo.md). O [catálogo](CATALOG.md) é gerado automaticamente, e os cartões podem ser exportados para [CSV](flashcards.csv) e usados em uma planilha. O GitHub Actions valida automaticamente os materiais estruturados alterados.
 
+O projeto inclui um exemplo estruturado de nível avançado, testes automatizados e instruções de [desenvolvimento](docs/desenvolvimento.md). A automação verifica tanto a estrutura dos materiais quanto a geração do catálogo e dos cartões.
+
 O [status atual](STATUS.md) mostra o que já foi concluído e o que ainda falta para um primeiro lançamento mais forte. O projeto também possui [política de segurança](SECURITY.md) e [código de conduta](CODE_OF_CONDUCT.md).
 
 ## Status

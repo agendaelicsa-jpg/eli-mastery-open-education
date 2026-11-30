@@ -1,3 +1,5 @@
 id,material,level,front,back,source_file
+construir-procedimento-decisao-avancado-1,Construir um procedimento de decisão em situação nova,avancado,O que deve ser separado antes de analisar uma situação nova?,"Os fatos comuns, os fatos novos, as hipóteses e as informações ainda não conferidas.",materiais/estruturados/exemplo-nivel-avancado.json
+construir-procedimento-decisao-avancado-2,Construir um procedimento de decisão em situação nova,avancado,O que torna uma conclusão provisória mais confiável?,"Explicar quais fatos foram considerados, indicar a justificativa e registrar o que ainda precisa ser conferido.",materiais/estruturados/exemplo-nivel-avancado.json
 classificar-informacao-inicial-1,"Classificar uma informação: definição, exemplo ou dúvida",inicial,O que é uma definição?,Uma frase que explica o significado de algo.,materiais/estruturados/exemplo-nivel-inicial.json
 classificar-informacao-inicial-2,"Classificar uma informação: definição, exemplo ou dúvida",inicial,O que é uma dúvida?,Uma indicação do que ainda precisa ser esclarecido.,materiais/estruturados/exemplo-nivel-inicial.json
