@@ -46,6 +46,10 @@ Essas práticas não substituem avaliação ou acompanhamento profissional. O pr
 
 A estrutura será ampliada conforme os primeiros materiais forem revisados. Nenhum arquivo da plataforma privada Eli Mastery Academy faz parte deste repositório.
 
+## Primeiro kit gratuito
+
+O [primeiro kit gratuito](docs/kit-inicial.md) já reúne um checklist de sessão, um modelo de revisão espaçada, um registro de dúvidas e um acompanhamento semanal. Os arquivos podem ser usados como texto, impressos ou adaptados para uma planilha.
+
 ## Status
 
 Projeto inicial em planejamento e organização. Ainda não representa uma plataforma educacional completa nem contém métricas consolidadas de usuários, downloads ou colaboradores externos.
