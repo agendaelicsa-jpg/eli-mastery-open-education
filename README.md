@@ -48,7 +48,7 @@ A estrutura será ampliada conforme os primeiros materiais forem revisados. Nenh
 
 ## Primeiro kit gratuito
 
-O [primeiro kit gratuito](docs/kit-inicial.md) já reúne um checklist de sessão, um modelo de revisão espaçada, um registro de dúvidas e um acompanhamento semanal. Os arquivos podem ser usados como texto, impressos ou adaptados para uma planilha.
+O [primeiro kit gratuito](materiais/kit-inicial.md) já reúne um checklist de sessão, um modelo de revisão espaçada, um registro de dúvidas e um acompanhamento semanal. Os arquivos podem ser usados como texto, impressos ou adaptados para uma planilha.
 
 A [Trilha zero: organizar o próprio estudo](materiais/trilha-zero-organizacao.md) apresenta um caminho inicial em cinco sessões flexíveis. O projeto também documenta [como testar os materiais](docs/como-testar.md) e mantém uma [política de privacidade](docs/privacidade.md) para orientar exemplos, feedback e contribuições.
 
@@ -67,6 +67,8 @@ Para permitir expansão futura, o projeto também possui um [formato JSON](espec
 O projeto inclui um exemplo estruturado de nível avançado, testes automatizados e instruções de [desenvolvimento](docs/desenvolvimento.md). A automação verifica tanto a estrutura dos materiais quanto a geração do catálogo e dos cartões.
 
 Também existe uma [interface local de estudo](app/README.md), sem login, servidor de aplicação ou coleta de dados. Ela lê os materiais JSON, filtra por nível, exibe atividades e revisa cartões usando apenas o armazenamento local do navegador.
+
+Para uma avaliação externa, o projeto mantém um [changelog](CHANGELOG.md), metadados de [citação](CITATION.cff) e uma [preparação honesta para o Claude for Open Source](docs/candidatura-claude-for-open-source.md). Esses arquivos não afirmam elegibilidade nem substituem a análise da organização responsável.
 
 O [status atual](STATUS.md) mostra o que já foi concluído e o que ainda falta para um primeiro lançamento mais forte. O projeto também possui [política de segurança](SECURITY.md) e [código de conduta](CODE_OF_CONDUCT.md).
 
