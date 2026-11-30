@@ -54,6 +54,8 @@ A [Trilha zero: organizar o próprio estudo](materiais/trilha-zero-organizacao.m
 
 O [exemplo preenchido](materiais/exemplo-preenchido.md) mostra uma situação fictícia do começo ao acompanhamento semanal. Os [critérios de qualidade](docs/criterios-de-qualidade.md) orientam a revisão de novos materiais antes da publicação.
 
+A [trilha-piloto](materiais/trilha-piloto/01-definir-o-objetivo.md) ensina a definir objetivos, dividir tópicos e verificar a compreensão. Para exames específicos, o projeto seguirá o [processo de uso de edital oficial](docs/uso-de-edital.md), evitando inventar ou desatualizar requisitos.
+
 ## Status
 
 Projeto inicial em planejamento e organização. Ainda não representa uma plataforma educacional completa nem contém métricas consolidadas de usuários, downloads ou colaboradores externos.
