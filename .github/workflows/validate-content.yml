@@ -1,0 +1,31 @@
+name: Validar conteúdo estruturado
+
+on:
+  push:
+    paths:
+      - 'materiais/estruturados/**'
+      - 'scripts/validate_materials.py'
+      - 'especificacao/material.schema.json'
+      - '.github/workflows/validate-content.yml'
+  pull_request:
+    paths:
+      - 'materiais/estruturados/**'
+      - 'scripts/validate_materials.py'
+      - 'especificacao/material.schema.json'
+      - '.github/workflows/validate-content.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Validar materiais
+        run: python scripts/validate_materials.py

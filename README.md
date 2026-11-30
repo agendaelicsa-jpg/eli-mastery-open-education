@@ -62,6 +62,8 @@ Os futuros materiais seguirão uma [arquitetura de níveis](docs/arquitetura-de-
 
 A [demonstração dos cinco níveis](materiais/demonstracao-cinco-niveis.md) aplica essa arquitetura a um tema fictício. A [rubrica de progressão](modelos/rubrica-progressao.md) ajuda a escolher o próximo desafio sem transformar o nível em um rótulo pessoal.
 
+Para permitir expansão futura, o projeto também possui um [formato JSON](especificacao/material.schema.json), um [validador sem dependências externas](scripts/validate_materials.py) e um [pipeline de conteúdo](docs/pipeline-de-conteudo.md). O GitHub Actions valida automaticamente os materiais estruturados alterados.
+
 O [status atual](STATUS.md) mostra o que já foi concluído e o que ainda falta para um primeiro lançamento mais forte. O projeto também possui [política de segurança](SECURITY.md) e [código de conduta](CODE_OF_CONDUCT.md).
 
 ## Status

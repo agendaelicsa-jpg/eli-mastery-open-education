@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/agendaelicsa-jpg/eli-mastery-open-education/blob/main/especificacao/material.schema.json",
+  "title": "Material educacional Eli Mastery Open Education",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "title", "level", "objective", "activity", "verification", "accessibility", "sources", "review"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{2,80}$"},
+    "title": {"type": "string", "minLength": 3},
+    "area": {"type": "string"},
+    "subject": {"type": "string"},
+    "topic": {"type": "string"},
+    "level": {"enum": ["inicial", "basico", "intermediario", "avancado", "desafio"]},
+    "objective": {"type": "string", "minLength": 10},
+    "support": {"type": "array", "items": {"type": "string"}},
+    "activity": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 3}},
+    "verification": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 3}},
+    "accessibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["clear_instructions", "small_steps", "adaptation", "privacy_checked"],
+      "properties": {
+        "clear_instructions": {"type": "boolean"},
+        "small_steps": {"type": "boolean"},
+        "adaptation": {"type": "string", "minLength": 10},
+        "privacy_checked": {"const": true}
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["title", "url_or_note"],
+        "properties": {
+          "title": {"type": "string", "minLength": 3},
+          "url_or_note": {"type": "string", "minLength": 3}
+        }
+      }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "last_reviewed", "reviewer_note"],
+      "properties": {
+        "status": {"enum": ["draft", "review", "published"]},
+        "last_reviewed": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+        "reviewer_note": {"type": "string", "minLength": 10}
+      }
+    }
+  }
+}

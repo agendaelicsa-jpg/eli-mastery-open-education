@@ -1,0 +1,40 @@
+{
+  "id": "classificar-informacao-inicial",
+  "title": "Classificar uma informação: definição, exemplo ou dúvida",
+  "area": "organização dos estudos",
+  "subject": "compreensão e revisão",
+  "topic": "classificação inicial de informações",
+  "level": "inicial",
+  "objective": "Reconhecer se uma frase apresenta uma definição, um exemplo ou uma dúvida.",
+  "support": [
+    "definição explica o significado de algo",
+    "exemplo mostra uma situação concreta",
+    "dúvida indica o que ainda precisa ser esclarecido"
+  ],
+  "activity": [
+    "Leia uma frase curta.",
+    "Escolha uma das três categorias.",
+    "Explique em uma frase o motivo da escolha."
+  ],
+  "verification": [
+    "A pessoa identifica a categoria correta.",
+    "A justificativa relaciona a categoria à função da frase."
+  ],
+  "accessibility": {
+    "clear_instructions": true,
+    "small_steps": true,
+    "adaptation": "Permitir resposta escrita, oral, visual ou com apoio de exemplos.",
+    "privacy_checked": true
+  },
+  "sources": [
+    {
+      "title": "Material autoral demonstrativo",
+      "url_or_note": "Exemplo fictício criado para este repositório."
+    }
+  ],
+  "review": {
+    "status": "published",
+    "last_reviewed": "2026-11-30",
+    "reviewer_note": "Exemplo revisado quanto à clareza, privacidade e coerência com o nível inicial."
+  }
+}
