@@ -60,6 +60,8 @@ Quem quiser participar pode consultar [como contribuir](docs/como-contribuir.md)
 
 Os futuros materiais seguirão uma [arquitetura de níveis](docs/arquitetura-de-niveis.md), do Inicial ao Desafio e transferência. A [ficha de material](modelos/ficha-de-material.md) ajudará a registrar objetivo, apoio, verificação, adaptação de dificuldade, fontes e revisão de acessibilidade.
 
+A [demonstração dos cinco níveis](materiais/demonstracao-cinco-niveis.md) aplica essa arquitetura a um tema fictício. A [rubrica de progressão](modelos/rubrica-progressao.md) ajuda a escolher o próximo desafio sem transformar o nível em um rótulo pessoal.
+
 O [status atual](STATUS.md) mostra o que já foi concluído e o que ainda falta para um primeiro lançamento mais forte. O projeto também possui [política de segurança](SECURITY.md) e [código de conduta](CODE_OF_CONDUCT.md).
 
 ## Status
