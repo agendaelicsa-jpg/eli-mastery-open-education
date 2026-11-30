@@ -66,6 +66,8 @@ Para permitir expansão futura, o projeto também possui um [formato JSON](espec
 
 O projeto inclui um exemplo estruturado de nível avançado, testes automatizados e instruções de [desenvolvimento](docs/desenvolvimento.md). A automação verifica tanto a estrutura dos materiais quanto a geração do catálogo e dos cartões.
 
+Também existe uma [interface local de estudo](app/README.md), sem login, servidor de aplicação ou coleta de dados. Ela lê os materiais JSON, filtra por nível, exibe atividades e revisa cartões usando apenas o armazenamento local do navegador.
+
 O [status atual](STATUS.md) mostra o que já foi concluído e o que ainda falta para um primeiro lançamento mais forte. O projeto também possui [política de segurança](SECURITY.md) e [código de conduta](CODE_OF_CONDUCT.md).
 
 ## Status

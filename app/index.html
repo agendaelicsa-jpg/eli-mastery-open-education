@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Interface local do Eli Mastery Open Education para estudar materiais e cartões de revisão.">
+    <title>Eli Mastery — Estudo aberto</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Ir para o conteúdo</a>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">ELI MASTERY OPEN EDUCATION</p>
+        <h1>Estudo aberto</h1>
+        <p class="subtitle">Materiais progressivos, revisão local e privacidade por padrão.</p>
+      </div>
+      <button id="theme-toggle" class="button secondary" type="button" aria-pressed="false">Modo escuro</button>
+    </header>
+
+    <main id="main" class="layout">
+      <aside class="sidebar" aria-label="Filtros de estudo">
+        <label for="level-filter">Filtrar por nível</label>
+        <select id="level-filter">
+          <option value="todos">Todos os níveis</option>
+          <option value="inicial">Inicial</option>
+          <option value="basico">Básico</option>
+          <option value="intermediario">Intermediário</option>
+          <option value="avancado">Avançado</option>
+          <option value="desafio">Desafio</option>
+        </select>
+        <p class="privacy-note">Seu progresso fica apenas neste navegador. Esta interface não envia dados para um servidor.</p>
+        <div id="progress-summary" class="progress-summary" aria-live="polite"></div>
+      </aside>
+
+      <section class="content" aria-labelledby="content-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">CATÁLOGO</p>
+            <h2 id="content-title">Escolha um material</h2>
+          </div>
+          <span id="material-count" class="badge">Carregando</span>
+        </div>
+        <div id="materials" class="materials" aria-live="polite"></div>
+
+        <article id="study-panel" class="study-panel" hidden aria-labelledby="study-title">
+          <div class="study-heading">
+            <div>
+              <p id="study-level" class="eyebrow"></p>
+              <h2 id="study-title"></h2>
+            </div>
+            <button id="close-study" class="button secondary" type="button">Fechar</button>
+          </div>
+          <p id="study-objective" class="objective"></p>
+          <div class="study-grid">
+            <section>
+              <h3>Atividade</h3>
+              <ol id="study-activity"></ol>
+            </section>
+            <section>
+              <h3>Verificação</h3>
+              <ul id="study-verification"></ul>
+            </section>
+          </div>
+          <section class="flashcards" aria-labelledby="flashcards-title">
+            <div class="section-heading compact">
+              <h3 id="flashcards-title">Cartões de revisão</h3>
+              <span id="card-position" class="badge"></span>
+            </div>
+            <button id="flashcard" class="flashcard" type="button" aria-label="Mostrar resposta do cartão">
+              <span class="card-label">Pergunta</span>
+              <strong id="card-front"></strong>
+              <span id="card-back" class="card-back" hidden></span>
+            </button>
+            <div class="card-actions">
+              <button id="previous-card" class="button secondary" type="button">Anterior</button>
+              <button id="next-card" class="button primary" type="button">Próximo</button>
+            </div>
+          </section>
+        </article>
+      </section>
+    </main>
+    <footer class="footer"><a href="../README.md">Sobre o projeto</a><span>Sem login · sem coleta · código aberto</span></footer>
+    <script src="app.js" type="module"></script>
+  </body>
+</html>
