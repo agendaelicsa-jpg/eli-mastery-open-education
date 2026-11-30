@@ -20,6 +20,16 @@
     "A pessoa identifica a categoria correta.",
     "A justificativa relaciona a categoria à função da frase."
   ],
+  "flashcards": [
+    {
+      "front": "O que é uma definição?",
+      "back": "Uma frase que explica o significado de algo."
+    },
+    {
+      "front": "O que é uma dúvida?",
+      "back": "Uma indicação do que ainda precisa ser esclarecido."
+    }
+  ],
   "accessibility": {
     "clear_instructions": true,
     "small_steps": true,

@@ -1,0 +1,3 @@
+id,material,level,front,back,source_file
+classificar-informacao-inicial-1,"Classificar uma informação: definição, exemplo ou dúvida",inicial,O que é uma definição?,Uma frase que explica o significado de algo.,materiais/estruturados/exemplo-nivel-inicial.json
+classificar-informacao-inicial-2,"Classificar uma informação: definição, exemplo ou dúvida",inicial,O que é uma dúvida?,Uma indicação do que ainda precisa ser esclarecido.,materiais/estruturados/exemplo-nivel-inicial.json
