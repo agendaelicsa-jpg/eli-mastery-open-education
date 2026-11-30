@@ -58,6 +58,8 @@ A [trilha-piloto](materiais/trilha-piloto/01-definir-o-objetivo.md) ensina a def
 
 Quem quiser participar pode consultar [como contribuir](docs/como-contribuir.md). O GitHub também oferece modelos de issue para sugestão de material, feedback de acessibilidade e relato de problema.
 
+Os futuros materiais seguirão uma [arquitetura de níveis](docs/arquitetura-de-niveis.md), do Inicial ao Desafio e transferência. A [ficha de material](modelos/ficha-de-material.md) ajudará a registrar objetivo, apoio, verificação, adaptação de dificuldade, fontes e revisão de acessibilidade.
+
 O [status atual](STATUS.md) mostra o que já foi concluído e o que ainda falta para um primeiro lançamento mais forte. O projeto também possui [política de segurança](SECURITY.md) e [código de conduta](CODE_OF_CONDUCT.md).
 
 ## Status

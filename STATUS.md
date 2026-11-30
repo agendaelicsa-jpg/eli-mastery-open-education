@@ -6,6 +6,8 @@ O repositório já possui uma apresentação pública da iniciativa, licença MI
 
 A base atual não contém código da plataforma privada, dados de alunos, credenciais, tokens ou integrações institucionais. O conteúdo foi escrito para ser geral e não depende de um exame específico.
 
+Também foi definida uma arquitetura de níveis progressivos, do Inicial ao Desafio e transferência, com uma ficha padrão para novos materiais.
+
 ## Ainda falta para um primeiro lançamento mais forte
 
 ### 1. Escolher o primeiro público prioritário
