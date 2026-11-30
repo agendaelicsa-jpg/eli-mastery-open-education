@@ -56,6 +56,8 @@ O [exemplo preenchido](materiais/exemplo-preenchido.md) mostra uma situação fi
 
 A [trilha-piloto](materiais/trilha-piloto/01-definir-o-objetivo.md) ensina a definir objetivos, dividir tópicos, verificar a compreensão, praticar, ajustar e fechar um ciclo de estudo. Para exames específicos, o projeto seguirá o [processo de uso de edital oficial](docs/uso-de-edital.md), evitando inventar ou desatualizar requisitos. Novos visitantes podem consultar a [FAQ](docs/faq.md).
 
+Quem quiser participar pode consultar [como contribuir](docs/como-contribuir.md). O GitHub também oferece modelos de issue para sugestão de material, feedback de acessibilidade e relato de problema.
+
 ## Status
 
 Projeto inicial em planejamento e organização. Ainda não representa uma plataforma educacional completa nem contém métricas consolidadas de usuários, downloads ou colaboradores externos.
