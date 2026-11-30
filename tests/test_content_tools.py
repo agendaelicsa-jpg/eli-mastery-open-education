@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import csv
+import json
 import subprocess
 import sys
 import tempfile
@@ -52,6 +53,24 @@ class ContentToolsTests(unittest.TestCase):
             self.assertGreaterEqual(len(rows), 4)
             self.assertIn("front", rows[0])
             self.assertIn("back", rows[0])
+
+    def test_app_data_is_generated(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "materials.json"
+            result = subprocess.run(
+                [sys.executable, "scripts/build_app_data.py", "materiais/estruturados", str(output)],
+                cwd=ROOT,
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            materials = json.loads(output.read_text(encoding="utf-8"))
+            self.assertEqual(len(materials), 2)
+            self.assertEqual(
+                {material["id"] for material in materials},
+                {"classificar-informacao-inicial", "construir-procedimento-decisao-avancado"},
+            )
 
 
 if __name__ == "__main__":

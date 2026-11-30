@@ -12,6 +12,7 @@ python scripts/validate_materials.py
 
 ```bash
 python scripts/build_catalog.py
+python scripts/build_app_data.py
 python scripts/export_flashcards.py
 ```
 
@@ -21,6 +22,6 @@ python scripts/export_flashcards.py
 python -m unittest discover -s tests -p 'test_*.py'
 ```
 
-Os testes usam apenas a biblioteca padrão do Python. Eles verificam se os materiais são aceitos pelo validador, se o catálogo pode ser gerado e se os cartões podem ser exportados para CSV.
+Os testes usam apenas a biblioteca padrão do Python. Eles verificam se os materiais são aceitos pelo validador, se o catálogo e o índice da interface podem ser gerados e se os cartões podem ser exportados para CSV.
 
-Antes de abrir um pull request, execute os três comandos e confira se os arquivos derivados foram atualizados quando necessário.
+Antes de abrir um pull request, execute os comandos de validação e confira se `CATALOG.md`, `flashcards.csv` e `app/materials.json` foram atualizados quando necessário.

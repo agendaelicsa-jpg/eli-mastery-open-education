@@ -5,12 +5,16 @@ on:
     paths:
       - 'materiais/estruturados/**'
       - 'scripts/validate_materials.py'
+      - 'scripts/build_app_data.py'
+      - 'app/**'
       - 'especificacao/material.schema.json'
       - '.github/workflows/validate-content.yml'
   pull_request:
     paths:
       - 'materiais/estruturados/**'
       - 'scripts/validate_materials.py'
+      - 'scripts/build_app_data.py'
+      - 'app/**'
       - 'especificacao/material.schema.json'
       - '.github/workflows/validate-content.yml'
 
@@ -29,5 +33,7 @@ jobs:
           python-version: '3.x'
       - name: Validar materiais
         run: python scripts/validate_materials.py
+      - name: Gerar índice da interface
+        run: python scripts/build_app_data.py
       - name: Executar testes
         run: python -m unittest discover -s tests -p 'test_*.py'

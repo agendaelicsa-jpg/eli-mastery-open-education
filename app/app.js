@@ -1,8 +1,3 @@
-const MATERIAL_PATHS = [
-  '../materiais/estruturados/exemplo-nivel-inicial.json',
-  '../materiais/estruturados/exemplo-nivel-avancado.json',
-];
-
 const state = {
   materials: [],
   selected: null,
@@ -21,9 +16,9 @@ const levelLabels = {
 };
 
 async function loadMaterials() {
-  const responses = await Promise.all(MATERIAL_PATHS.map((path) => fetch(path)));
-  if (responses.some((response) => !response.ok)) throw new Error('Não foi possível carregar o catálogo.');
-  state.materials = await Promise.all(responses.map((response) => response.json()));
+  const response = await fetch('materials.json');
+  if (!response.ok) throw new Error('Não foi possível carregar o índice de materiais.');
+  state.materials = await response.json();
   renderMaterials();
   updateSummary();
 }
