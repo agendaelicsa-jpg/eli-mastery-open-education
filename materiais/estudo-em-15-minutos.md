@@ -4,6 +4,8 @@ Use este roteiro quando não couber uma sessão longa ou quando você estiver re
 
 Você só precisa de um tópico, uma fonte para conferir e um lugar para anotar. Pode usar papel ou copiar a ficha para o celular. Não precisa de conta nem aplicativo.
 
+**Prefere preencher no navegador?** Abra a [ficha HTML no GitHub](../app/sessao-15/index.html), use o botão de baixar o arquivo e abra o `index.html` baixado no navegador. Funciona sem internet, login ou armazenamento de anotações. Use **Imprimir ou salvar em PDF** se quiser guardar a ficha preenchida.
+
 ## Checklist
 
 | Tempo sugerido | O que fazer |
