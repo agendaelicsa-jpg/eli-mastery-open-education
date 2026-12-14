@@ -4,6 +4,7 @@ Iniciativa aberta da Eli Mastery Academy para ampliar o acesso a recursos de est
 
 ## Comece por aqui
 
+- **Só tenho 15 minutos:** use o [roteiro para dias corridos](materiais/estudo-em-15-minutos.md), com checklist e exemplo preenchido.
 - **Quero estudar hoje:** abra o [checklist de uma sessão](modelos/checklist-sessao.md). Escolha um tópico pequeno, escreva o que quer conseguir fazer e encerre anotando o próximo passo.
 - **Quero montar uma rotina:** siga a [Trilha zero](materiais/trilha-zero-organizacao.md) em cinco sessões flexíveis. Se preferir ver como fica antes de preencher, comece pelo [exemplo fictício](materiais/exemplo-preenchido.md).
 - **Quero praticar com cartões:** veja o [catálogo de atividades](CATALOG.md) ou siga as [instruções da interface local](app/README.md). A interface não pede conta; o progresso fica no navegador usado.
