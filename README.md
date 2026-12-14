@@ -2,6 +2,15 @@
 
 Iniciativa aberta da Eli Mastery Academy para ampliar o acesso a recursos de estudo, organização da aprendizagem e preparação para exames.
 
+## Comece por aqui
+
+- **Quero estudar hoje:** abra o [checklist de uma sessão](modelos/checklist-sessao.md). Escolha um tópico pequeno, escreva o que quer conseguir fazer e encerre anotando o próximo passo.
+- **Quero montar uma rotina:** siga a [Trilha zero](materiais/trilha-zero-organizacao.md) em cinco sessões flexíveis. Se preferir ver como fica antes de preencher, comece pelo [exemplo fictício](materiais/exemplo-preenchido.md).
+- **Quero praticar com cartões:** veja o [catálogo de atividades](CATALOG.md) ou siga as [instruções da interface local](app/README.md). A interface não pede conta; o progresso fica no navegador usado.
+- **Quero contribuir:** leia [como contribuir](docs/como-contribuir.md). Se encontrou uma instrução confusa, conte onde travou e proponha uma frase mais clara, sem incluir dados pessoais.
+
+Os materiais em Markdown podem ser lidos direto no GitHub. Não é preciso instalar nada para usar o [kit gratuito](materiais/kit-inicial.md).
+
 ## Sobre o projeto
 
 Este repositório reúne materiais, modelos e ideias educacionais que podem ser utilizados, adaptados e aprimorados pela comunidade. O projeto está em fase inicial e será construído gradualmente, com atenção à clareza, à responsabilidade e à acessibilidade.
@@ -46,7 +55,7 @@ Essas práticas não substituem avaliação ou acompanhamento profissional. O pr
 
 A estrutura será ampliada conforme os primeiros materiais forem revisados. Nenhum arquivo da plataforma privada Eli Mastery Academy faz parte deste repositório.
 
-## Primeiro kit gratuito
+## Materiais, formatos e documentação
 
 O [primeiro kit gratuito](materiais/kit-inicial.md) já reúne um checklist de sessão, um modelo de revisão espaçada, um registro de dúvidas e um acompanhamento semanal. Os arquivos podem ser usados como texto, impressos ou adaptados para uma planilha.
 
@@ -68,13 +77,13 @@ O projeto inclui uma demonstração estruturada nos cinco níveis, testes automa
 
 Também existe uma [interface local de estudo](app/README.md), sem login, servidor de aplicação ou coleta de dados. Ela lê os materiais JSON, filtra por nível, exibe atividades e revisa cartões usando apenas o armazenamento local do navegador.
 
-Para uma avaliação externa, o projeto mantém um [changelog](CHANGELOG.md), metadados de [citação](CITATION.cff) e uma [preparação honesta para o Claude for Open Source](docs/candidatura-claude-for-open-source.md). Esses arquivos não afirmam elegibilidade nem substituem a análise da organização responsável.
+Para acompanhar e reutilizar o projeto, consulte o [histórico de mudanças](CHANGELOG.md) e os [metadados de citação](CITATION.cff).
 
 O [status atual](STATUS.md) mostra o que já foi concluído e o que ainda falta para um primeiro lançamento mais forte. O projeto também possui [política de segurança](SECURITY.md) e [código de conduta](CODE_OF_CONDUCT.md).
 
 ## Status
 
-Projeto inicial em planejamento e organização. Ainda não representa uma plataforma educacional completa nem contém métricas consolidadas de usuários, downloads ou colaboradores externos.
+A versão pública já oferece modelos de estudo, trilhas, atividades estruturadas e uma interface local. É um projeto em fase inicial, separado da plataforma privada, e ainda não tem métricas consolidadas de uso ou de contribuições externas.
 
 ## Como contribuir
 
