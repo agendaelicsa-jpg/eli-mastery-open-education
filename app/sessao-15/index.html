@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ficha de estudo em 15 minutos | Eli Mastery Open Education</title>
+<style>
+:root{color-scheme:light;--ink:#19263b;--bg:#f4f6fa;--line:#66768a;--accent:#164b76}
+*{box-sizing:border-box}html{font:100%/1.55 system-ui,sans-serif}body{margin:0;color:var(--ink);background:var(--bg)}
+main{max-width:48rem;margin:auto;padding:clamp(1rem,4vw,2.5rem)}header{margin-bottom:1.25rem}
+h1{font-size:clamp(1.8rem,5vw,2.5rem);line-height:1.2;margin:.3rem 0 .65rem}h2{line-height:1.3;font-size:1.25rem}
+p{margin:.45rem 0}.marca{font-size:.95rem;color:#344860}a{color:#123e69}
+section,details{padding:1rem;background:white;border:1px solid var(--line);border-radius:.55rem;margin:1rem 0}
+summary{font-weight:650;cursor:pointer;min-height:2.25rem}label{display:block;font-weight:650;margin-top:1rem}
+small{font-size:.92rem;display:block;margin-bottom:.25rem;color:#344860}
+textarea{display:block;width:100%;min-height:4.3rem;resize:vertical;border:1px solid var(--line);border-radius:.3rem;padding:.6rem;color:inherit;background:white;font:inherit}
+button{font:inherit;font-weight:650;background:var(--accent);border:1px solid var(--accent);color:white;min-height:2.75rem;padding:.4rem .9rem;border-radius:.35rem;cursor:pointer}
+:focus-visible{outline:3px solid #8f3804;outline-offset:3px}.print-copy{display:none}
+@page{margin:15mm}
+@media print{body{background:white;color:black}main{padding:0;max-width:none}.screen-only,textarea,small,details,footer{display:none!important}section{border:none;padding:0}label{break-after:avoid}h1,h2{break-after:avoid}.print-copy{display:block;white-space:pre-wrap;overflow-wrap:anywhere;min-height:13mm;border-bottom:1px solid #888}}
+</style>
+</head>
+<body>
+<main>
+<header><p class="marca">Eli Mastery Open Education</p><h1>Ficha de estudo em 15 minutos</h1>
+<p>Escolha uma pergunta pequena. Tente responder sem consultar, confira e deixe a próxima revisão encaminhada.</p>
+<p class="screen-only">O tempo é só uma sugestão. A ficha não pede conta nem envia ou salva suas anotações. Se quiser guardá-las, imprima ou salve em PDF antes de fechar.</p></header>
+<details class="screen-only"><summary>Ver um exemplo preenchido</summary>
+<p><strong>Pergunta:</strong> Uma mochila de R$ 80 teve desconto de 15%. Quanto vou pagar?</p>
+<p><strong>Tentativa:</strong> Calculei 10% (R$ 8) e 5% (R$ 4). Somei os descontos e respondi R$ 12.</p>
+<p><strong>Correção:</strong> R$ 12 é o desconto. Subtraí R$ 12 de R$ 80: vou pagar R$ 68.</p>
+<p><strong>Próxima revisão:</strong> Amanhã, vou calcular o preço final de um produto de R$ 60 com 20% de desconto.</p></details>
+<section aria-labelledby="ficha"><h2 id="ficha">Minha sessão</h2>
+<label for="pergunta">1. Qual pergunta quero responder? (2 min)</label><textarea id="pergunta" rows="2" autocomplete="off"></textarea><p class="print-copy" id="c-pergunta"></p>
+<label for="tentativa">2. O que consegui responder sem olhar? (5 min)</label><small id="d-tentativa">Pode escrever só o que lembrou. Não precisa acertar de primeira.</small><textarea id="tentativa" rows="3" autocomplete="off" aria-describedby="d-tentativa"></textarea><p class="print-copy" id="c-tentativa"></p>
+<label for="correcao">3. O que confirmei ou corrigi? (5 min)</label><small id="d-correcao">Compare com a fonte, feche-a e tente responder de novo.</small><textarea id="correcao" rows="3" autocomplete="off" aria-describedby="d-correcao"></textarea><p class="print-copy" id="c-correcao"></p>
+<label for="revisao">4. O que vou rever e quando? (3 min)</label><textarea id="revisao" rows="2" autocomplete="off"></textarea><p class="print-copy" id="c-revisao"></p>
+</section>
+<div class="screen-only"><button type="button" id="imprimir" hidden>Imprimir ou salvar em PDF</button><noscript><p>Sem JavaScript, use o menu de impressão para obter a ficha em branco.</p></noscript></div>
+<footer class="screen-only"><p><strong>Só tem 5 minutos?</strong> Tente responder uma pergunta, confira e anote uma correção.</p><p><a href="https://github.com/agendaelicsa-jpg/eli-mastery-open-education/blob/main/materiais/estudo-em-15-minutos.md">Voltar ao guia de estudo</a></p></footer>
+</main>
+<script>
+'use strict';
+const campos = ['pergunta', 'tentativa', 'correcao', 'revisao'];
+function copiarParaImpressao() {
+  for (const campo of campos) {
+    document.getElementById('c-' + campo).textContent = document.getElementById(campo).value;
+  }
+}
+for (const campo of campos) document.getElementById(campo).addEventListener('input', copiarParaImpressao);
+window.addEventListener('beforeprint', copiarParaImpressao);
+const imprimir = document.getElementById('imprimir');
+imprimir.hidden = false;
+imprimir.addEventListener('click', () => { copiarParaImpressao(); window.print(); });
+</script>
+</body>
+</html>
