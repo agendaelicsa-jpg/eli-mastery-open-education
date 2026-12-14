@@ -41,4 +41,6 @@ Escolha uma pergunta que já estava na sua lista. Tente responder, confira e ano
 
 Use uma pergunta curta que permita explicar o raciocínio. Dê um tempo de resposta individual e depois mostre a fonte ou uma resolução. Aceite resposta escrita, falada ou desenhada; não é preciso expor acertos e erros de ninguém ao grupo.
 
+Para aplicar com uma turma, use o [roteiro de 15 minutos em grupo](estudo-em-15-minutos-em-grupo.md), com exercício, resolução e modelo de feedback.
+
 Voltar ao [kit inicial gratuito](kit-inicial.md).
